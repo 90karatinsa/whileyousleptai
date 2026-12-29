@@ -155,6 +155,31 @@
   <section aria-labelledby="sources">
     <h2 id="sources">Sources <small>every claim, per video</small></h2>
     <details>
+      <summary>One graphics card: from 3 long chats to 64</summary>
+      <ul>
+        <li>On one 24 GB NVIDIA L4 with Qwen3-4B and 32,000-token chats, full-precision chat memory fit 3 chats at once and the new method served 64. Memory per token went from 147 KB to 2 KB, and for one chat from 4.72 GB to 84.7 MB: <a href="https://arxiv.org/abs/2612.40502">arXiv 2612.40502 (Dec 24, 2026)</a></li>
+        <li>The model kept 99.32% of its LongBench score (same paper). Code: <a href="https://github.com/hashgrid-labs/kvbits">github.com/hashgrid-labs/kvbits</a></li>
+        <li>Limits: a preprint, not peer reviewed. Compared with full-precision memory only, on small 4B and 8B models. A small encoder and decoder must be trained for each model, and peak throughput rose about 2x, not 64x.</li>
+        <li>Not sponsored, no affiliate links.</li>
+      </ul>
+    </details>
+    <details>
+      <summary>A chatbot persuades more when introduced as an expert</summary>
+      <ul>
+        <li>1,730 Americans who held a false or unsupported political belief discussed it with GPT-4o for five minutes. Certainty (0 to 10) fell by 1.1 points when it was labeled a human expert, 0.73 as ChatGPT and 0.48 as a survey taker who disagreed. Across the sample, 29% switched to the more accurate belief: <a href="https://doi.org/10.1093/pnasnexus/pgag399">Goel et al., PNAS Nexus (Dec 2026)</a></li>
+        <li>Limits: run in September 2024, no untreated control group, not every participant believed the label, and lasting effects were not tested.</li>
+        <li>Not sponsored, no affiliate links.</li>
+      </ul>
+    </details>
+    <details>
+      <summary>A 284B model on a 12 GB phone, at one token a second</summary>
+      <ul>
+        <li>The developer's own speed table lists a 12 GB Android phone running DeepSeek V4 Flash (284B parameters, a 91 GB file) at about 1 token per second, with most experts read from storage: <a href="https://github.com/Helldez/BigMoeOnEdge">github.com/Helldez/BigMoeOnEdge</a></li>
+        <li>Limits: the developer's figures, not our own test. The model is a compressed copy, and the method works for mixture-of-experts models.</li>
+        <li>Not sponsored, no affiliate links.</li>
+      </ul>
+    </details>
+    <details>
       <summary>The same data can back your claim, or say the opposite: 166 studies reanalyzed</summary>
       <ul>
         <li>AI agents reanalyzed 166 social and behavioral science studies from the claim and the data, without the paper. First analyses found significant support 68% of the time, against 92% for the published results (5% level): <a href="https://arxiv.org/abs/2612.38654">arXiv 2612.38654 (Dec 23, 2026)</a></li>
